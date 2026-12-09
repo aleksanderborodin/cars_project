@@ -26,6 +26,16 @@ general advantage, novelty or SOTA result**.
 Start with the [paper blueprint](docs/PAPER_BLUEPRINT.md): the consolidated idea
 register separates user ideas, assistant refinements, prior work and measured evidence.
 
+## Course defense and December comparison
+
+The [course defense package](docs/COURSE_DEFENSE_2026-12-09.md) links the edited
+PowerPoint, static slides, standalone report and Kiln videos. An exact match on
+20 development track IDs puts the December code-evolution results next to the
+October PPO runs: the evolved controller finished 9/20, versus 8/20 for each
+competent direct PPO actor, but scored lower. Both competent PPO actors with
+21-candidate search beat the evolved controller on mean reward and finishes.
+See [all 39 conditions](reports/course_project_source/paired20.md).
+
 ## Documentation index
 
 | Document | Read it for |
@@ -137,8 +147,7 @@ historical local search. The original local method remains the working reference
 The [Valdi audit](docs/VALDI_AUDIT.md) records external protocol differences before
 reproduction. No modern external baseline has yet been reproduced here.
 
-Bayesian search, independent/GPU simulators and agentic evolution remain future
-options. Privileged candidate-ranking values are user-only and excluded from all
+The [20-round agentic controller pilot](docs/AGENTIC_LOCAL_2026-12-08.md) completed in one persistent Codex conversation. Its selected controller gained 125.62 mean return over the matched grid on 20 development tracks. Bayesian search and independent/GPU simulators remain future options. Privileged candidate-ranking values are user-only and excluded from all
 agent, training and selection feedback. Final-test data remains unopened.
 
 The previous project is preserved on

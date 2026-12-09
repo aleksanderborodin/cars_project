@@ -8,3 +8,7 @@ logs/
 .pytest_cache/
 videos/
 private_diagnostics/
+
+# Office lock files and generated previews of the defense source
+.~lock.*#
+/reports/course_project_source/CarRacing-*-RU.html

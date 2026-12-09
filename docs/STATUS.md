@@ -1,5 +1,7 @@
 # Implementation and evidence status
 
+**December 8 controller evolution.** The [20-round agentic pilot](AGENTIC_LOCAL_2026-12-08.md) completed on December 8. All 20 turns resumed the same GPT-6.2 Sol conversation after the first turn opened it, using pinned CLI 0.174.0. Round 17 was selected on training tracks and scored 855.32 with 9/20 finishes on development, versus 729.70 and 1/20 for the parameter grid. Earlier session variants are excluded. The [December 9 paired comparison and course defense](COURSE_DEFENSE_2026-12-09.md) joins 39 saved conditions on 20 identical development tracks. Round 17 finishes more often than the two competent PPO policies directly, but below either on mean reward; with 21-candidate search both policies lead on both metrics.
+
 **October31 completed results:** both campaigns finished successfully. All30
 main conditions and eight pilot summaries are retained and input-hash verified.
 Search21 changes return by +22.06/−20.05/+6.65 for actor seeds0/1/2; the third
@@ -51,7 +53,7 @@ Search 21 achieved 884.48/72% versus direct 862.42/35.5%, with 362.11 ms p95 lat
 The lower-learning-rate trial's best checkpoint was 692.18/8% on 50 tracks and was
 not adopted. The [paper blueprint](PAPER_BLUEPRINT.md) now consolidates the proposed
 three-stage intervention study and explicitly attributed ideas. No trained visual/
-full-map diagnostic matrix, GPU simulator backend or agentic evolution has been implemented.
+full-map diagnostic matrix or GPU simulator backend has been implemented.
 
 **Current work:** [controlled geometry interventions](INTERVENTION_STUDY.md) are
 implemented: independent visible-reference and hidden-road substitutions around
@@ -265,9 +267,9 @@ No final-test identities/results or legacy unseen/hard results were inspected.
 - A [task-useful independent simulator](DECISION_USEFUL_SIMULATOR.md), GPU backend
   and driving-guided parameter/code adaptation are documented future ideas, not
   implemented. Realism is not an acceptance criterion for that proposed variant.
-- Agentic evolution is future work; archived Rust/evolution tooling stays archived.
+- A separate Python controller-evolution pilot is wired. The archived Rust tooling stays archived.
 
-The latest completed full suite passed **100 tests** (three upstream SWIG deprecation warnings).
+The latest completed full suite passed **145 tests** (three upstream SWIG deprecation warnings).
 Pytest discovery is now restricted to active `tests/`, excluding saved run snapshots.
 The original cleanup had 47 retained tests. New coverage includes partition sealing,
 local isolation, protocol equivalence, fit/reload, continuation, paired statistics

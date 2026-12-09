@@ -1,0 +1,67 @@
+{
+  "freeze": {
+    "parent": {
+      "run_id": "e20_parent_train",
+      "sha256": "d1f86115e01814b70493f8e0dc5bd1cc1057bae8b8d585894e7d73bbb6b1c312"
+    },
+    "grid": {
+      "run_id": "e20_grid_v45_g7",
+      "sha256": "02376e6e9db185d095b92b7140d9e0beec6f55cf3e40a17df0aff84307f9ba36"
+    },
+    "mutator": {
+      "run_id": "e20_mut_17",
+      "sha256": "4ce7a78655a45fa90e92b7bb9c8ffdeb69102b552094251cc119bb801b07618a"
+    }
+  },
+  "metrics": {
+    "parent": {
+      "return": 613.2149119772606,
+      "success": 0.3,
+      "progress": 0.7138049119772721,
+      "offroad": 220.55,
+      "speed": 48.70841058803745,
+      "gas": 0.12406693336696224,
+      "brake": 1.2545007440054893e-09
+    },
+    "grid": {
+      "return": 729.7008878198315,
+      "success": 0.05,
+      "progress": 0.829660887819845,
+      "offroad": 42.5,
+      "speed": 43.79756710205155,
+      "gas": 0.03653568529479407,
+      "brake": 0.0004682344842064301
+    },
+    "mutator": {
+      "return": 855.3234857290641,
+      "success": 0.45,
+      "progress": 0.9525934857290794,
+      "offroad": 2.55,
+      "speed": 49.116547021195295,
+      "gas": 0.3987520965837709,
+      "brake": 0.054191959906682644
+    }
+  },
+  "paired": {
+    "parent": {
+      "return_difference": 242.10857375180325,
+      "descriptive_track_bootstrap_95": [
+        114.73055002927352,
+        384.3614449667773
+      ],
+      "wins": 12,
+      "ties": 0,
+      "losses": 8
+    },
+    "grid": {
+      "return_difference": 125.62259790923262,
+      "descriptive_track_bootstrap_95": [
+        105.78279985986462,
+        145.4016042845736
+      ],
+      "wins": 20,
+      "ties": 0,
+      "losses": 0
+    }
+  }
+}

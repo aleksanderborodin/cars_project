@@ -118,7 +118,9 @@ or a change to current frozen runs or normal predictor-training defaults.
 Modularity, world models, and MPC are established ideas; no novelty, SOTA, or
 safety claim is established. Search explores a finite set/parameterization of
 behaviors; it does not enumerate every continuous action or guarantee the best
-real-world action. Agentic evolution remains future work, not a prerequisite.
+real-world action. The separate [agentic controller pilot](AGENTIC_LOCAL_2026-12-08.md)
+completed on December 8. Its [matched comparison with PPO](COURSE_DEFENSE_2026-12-09.md)
+is a retrospective join of recorded development outcomes, not a final-test run.
 
 ## Environment and information contracts
 
@@ -189,8 +191,7 @@ learned controller using the same representation, and direct candidate scoring
 when claiming that explicit simulation adds value. Compare controllers with a
 fixed predictor and predictors with fixed control/search to attribute gains.
 Keep the expert/full-map experiment as a privileged diagnostic or declared
-teacher. Rust/agentic evolution can be reconsidered as a separate later controller
-optimization route; its code remains archived now.
+teacher. The separate Python controller-evolution pilot completed its 20-round protocol. The older Rust code remains archived.
 
 ## Splits, fairness, and evaluation
 

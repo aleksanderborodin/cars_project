@@ -142,9 +142,7 @@ universal gate for all model-based control.
 - **Prediction space/model selection:** after normal training, use validation
   racing to select the predictor plus downstream system. Record all tuning and
   controller-training costs. Special task-loss training is not the default.
-- **Future agentic evolution:** possibly evolve controller/planner code, including
-  Rust, if it fits the system and improves results. The archived implementation
-  remains archived. This is not part of A–B and is not currently running.
+- **Agentic controller evolution:** the [20-round Python pilot](AGENTIC_LOCAL_2026-12-08.md) completed as a separate development experiment on December 8. The 20-turn continuous-thread lineage, its endpoint scores and cost accounting are recorded. The earlier bring-up and archived Rust tooling remain separate. The [20-track paired comparison](COURSE_DEFENSE_2026-12-09.md) is complete; independent lineages and a frozen final evaluation remain future work.
 
 - **Task-useful simulator:** future separately implemented/approximate or abstract
   programmed model, potentially GPU-executed and adapted by driving outcomes.

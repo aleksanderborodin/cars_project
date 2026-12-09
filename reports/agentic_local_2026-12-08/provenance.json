@@ -1,0 +1,16 @@
+{
+  "thread_id": "01a254bc-939a-7921-847b-0b12be8820f4",
+  "turns": 20,
+  "cli": "codex-cli 0.174.0",
+  "model": "gpt-6.2-sol",
+  "mutator_minutes": 12.7,
+  "winner": "e20_mut_17",
+  "runtime_sha256": "deb5e65e505750d91400be053d971df4864f4eec6c9322fe3e7c9520dedf79b1",
+  "sources": [
+    "runs/agentic_local_20_continuous/e20_lineage/launch.json",
+    "runs/agentic_local_20_continuous/e20_lineage/assessment.json",
+    "runs/agentic_local_20_continuous/e20_lineage/assessment_freeze.json"
+  ],
+  "source_run": "runs/agentic_local_20_continuous",
+  "elapsed_seconds": 877.75
+}

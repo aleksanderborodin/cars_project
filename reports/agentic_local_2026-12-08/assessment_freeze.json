@@ -1,0 +1,14 @@
+{
+  "parent": {
+    "run_id": "e20_parent_train",
+    "sha256": "d1f86115e01814b70493f8e0dc5bd1cc1057bae8b8d585894e7d73bbb6b1c312"
+  },
+  "grid": {
+    "run_id": "e20_grid_v45_g7",
+    "sha256": "02376e6e9db185d095b92b7140d9e0beec6f55cf3e40a17df0aff84307f9ba36"
+  },
+  "mutator": {
+    "run_id": "e20_mut_17",
+    "sha256": "4ce7a78655a45fa90e92b7bb9c8ffdeb69102b552094251cc119bb801b07618a"
+  }
+}

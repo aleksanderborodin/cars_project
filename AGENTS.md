@@ -21,7 +21,9 @@ origin (user, assistant, prior work) separately from evidence/implementation sta
   after normal predictive training. Special decision-focused predictor losses are
   not the default. Hidden-road prediction is one component, not the whole project.
 - Retain expert/known-track diagnostics as separate privileged experiments.
-  Agentic evolution (possibly Rust) is a future option, not the current work path.
+  A separate [Python controller-evolution pilot](docs/AGENTIC_LOCAL_2026-12-08.md)
+  is complete. Evolution of a planner or simulator and revival of the archived
+  Rust tooling are not part of the current work path.
 - A future custom simulator may be approximate or abstract: realism is optional,
   actual driving usefulness is the objective. Independent implementation, GPU
   execution and driving-guided parameter/code adaptation are separate future
@@ -49,7 +51,7 @@ scripts/      campaign runners, public summaries, replay/timing checks, training
 tests/        pytest
 docs/         active specification, research, references, roadmap, status, development
 runs/         outputs and historical artifacts, gitignored
-reports/      small public development tables, figures and provenance
+reports/      public development tables, figures, provenance and course materials
 private_diagnostics/ user-only monitor outputs, gitignored; agents must not read
 ```
 

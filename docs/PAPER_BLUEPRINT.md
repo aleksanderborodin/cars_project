@@ -265,7 +265,7 @@ assistant are recorded separately below and in the linked documents.
 | U18 | The simulator need only be useful for decisions, not physically realistic | Explicit user criterion for the future variant; accuracy is diagnostic |
 | U19 | Select/adapt simulator parameters or code using final driving utility | Future outer-loop study; remains action-conditioned simulation; optimization cost counts |
 | U20 | GPU implementation or another fast implementation for many imagined trials | Future implementation experiment; measure entire decision pipeline |
-| U21 | Agentic evolution for controller/planner or simulator, possibly Rust | Deferred separate optimization routes; archived tooling stays archived |
+| U21 | Agentic evolution for controller/planner or simulator, possibly Rust | [Separate 20-round Python controller pilot completed](AGENTIC_LOCAL_2026-12-08.md); [paired development comparison](COURSE_DEFENSE_2026-12-09.md) complete. Planner/simulator evolution and Rust remain future options; archived tooling stays archived |
 | U22 | Eventually validate on tracks with no training or tuning; rigorous train/dev/calibration/test and random streams | Infrastructure implemented; final evaluation remains sealed until whole-study freeze |
 | U23 | Preserve ideas, author intent, uncertainty, failures and interpretation; archive obsolete plans and index current work | Ongoing; this consolidated registry plus [archive](ARCHIVE.md) and research log |
 | U24 | Work autonomously toward a serious paper on this workstation, entirely in Gym simulation initially | Current authorization/scope; no promise of SOTA, acceptance or real-world transfer |

@@ -1,0 +1,35 @@
+/* Kiln Read: white drawing sheet, Plex, rule weights and one ember emphasis. */
+:root{--paper:#fff;--ink:#16130f;--sub:#605a52;--line:#d1cdc6;--wash:#f2f1ef;--fixed:#e6e4df;--blue:var(--ink);--orange:#e84c14;--ember-deep:#a8320a;--night:var(--ink)}
+html{font-family:"IBM Plex Sans Condensed",sans-serif;background:var(--wash)}
+.deck .page{padding:46px 73.33px 35px}
+.deck .page::before{content:"";position:absolute;inset:20px 46.67px;border:2px solid var(--ink);pointer-events:none}
+.report .page::before{content:"";position:absolute;inset:8mm;border:1px solid var(--ink);pointer-events:none}
+.head,.foot,.tag,.legend,caption,.scale,figcaption,table th,table td:not(:first-child){font-family:"IBM Plex Mono",monospace}
+.head{letter-spacing:.065em;font-weight:400;border:0;padding:0;margin-bottom:16px}
+.foot{letter-spacing:.03em;font-weight:400}
+.deck .head,.deck .foot{font-size:11px}
+.deck h1{font-size:57px;font-weight:600}
+.deck h2{font-size:40px;font-weight:600}
+.deck h3,.report h3{font-weight:600}
+.deck,.report{line-height:1.35}
+.deck .body{padding-bottom:11px}
+.report .body{font-size:16px;line-height:1.39}
+.report h1{font-weight:600}.report h2{font-weight:600}
+.report h2,.report h3,.report p{max-width:100%}
+.report .foot,.report .head{font-size:9px}
+.panel{border:0;border-radius:16px;background:var(--wash)}
+.stages .panel:nth-child(4){outline:2px solid var(--orange);outline-offset:-2px}
+.call{border:0;border-top:2px solid var(--ink);border-radius:0;padding:.4em 0 0;background:transparent}
+.formula{border:0;border-radius:8px;background:var(--wash);font-family:"Latin Modern Roman","DejaVu Serif",serif}
+.ref{color:var(--ember-deep)}
+table{border-block:2px solid var(--ink)}
+th{background:transparent;border-bottom:1px solid var(--ink)}
+tbody tr:last-child td{border-bottom:0}
+.deck table{font-size:.81em}.report table{font-size:.80em}
+.track{border-bottom-color:var(--line)}.span{background:var(--line)}
+.dot.b{border-color:var(--ink)}.dot.s{background:var(--orange)}
+.key{border-color:var(--ink)}.key.search{background:var(--orange)}
+.tabs{background:var(--paper);border-bottom:1px solid var(--line)}.tabs a{color:var(--ink);font-family:"IBM Plex Mono",monospace}
+.footage{padding:12px;background:var(--wash);border-radius:16px}.footage img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.footage figcaption{margin-top:.48em;font-size:.58em;line-height:1.45}.chip{font-family:"IBM Plex Mono",monospace;font-size:.62em;display:inline-block;border:1px solid var(--ink);background:white;padding:1px 5px;margin-bottom:5px}
+@media print{html{background:white}}

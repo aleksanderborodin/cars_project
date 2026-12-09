@@ -187,7 +187,9 @@ scientifically useful. Exact-track knowledge may help, but neither that benefit
 nor superiority of a particular expert is guaranteed. Comparing the same controller
 with global/local inputs is especially useful for isolating the information effect.
 
-## Future option: agentic evolution
+## Agentic evolution
+
+**2026-12-08 update.** The user requested a separate Codex GPT-6.2 Sol mutator, 20 iterations and a workflow modeled on Fixplain. After reviewing readiness, the user authorized launch with the currently installed Codex CLI pinned first. The [completed experiment](AGENTIC_LOCAL_2026-12-08.md) records the decision and outcome. Earlier planning notes follow.
 
 The user proposes agentic evolution as a possible future way of creating or
 improving the algorithm that consumes predictions and drives the car. This could
